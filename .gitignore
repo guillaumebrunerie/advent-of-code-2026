@@ -1,0 +1,6 @@
+/target/
+
+# Keep personal puzzle inputs and example files local.
+*.txt
+.env*
+/inputs/
